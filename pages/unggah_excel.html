@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unggah Excel - Dinsos Kota Batu</title>
+    <link rel="stylesheet" href="../assets/css/unggah_style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <img src="../assets/images/Logo Dinas Sosial.png" alt="Logo Dinsos" class="logo-icon">
+            <h1 class="logo-text">Admin Dinsos</h1>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="admin_dashboard.html"><i class='bx bxs-dashboard'></i> Dasbor</a></li>
+            <li><a href="kelola_data.html"><i class='bx bxs-data'></i> Kelola Data</a></li>
+            <li class="active"><a href="unggah_excel.html"><i class='bx bxs-file-import'></i> Unggah Excel</a></li>
+            <li><a href="#"><i class='bx bxs-user-account'></i> Manajemen Staf</a></li>
+            <li><a href="../index.html"><i class='bx bx-log-out'></i> Logout</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <header class="main-header">
+            <h2>Unggah Data Massal (Excel)</h2>
+            <div class="user-info">
+                <span>admin@dinsos.batu.go.id</span>
+                <img src="../assets/images/user-avatar.png" alt="Avatar" class="avatar">
+            </div>
+        </header>
+
+        <section class="content">
+            <div class="content-card">
+                <h3 class="card-title">Formulir Unggah Data Lansia</h3>
+                <p class="instruction">Unggah file Excel untuk menambah atau memperbarui data lansia secara massal. Pastikan format file sesuai dengan template yang disediakan.</p>
+                
+                <a href="#" class="download-template">
+                    <i class='bx bxs-download'></i> Download Template Excel
+                </a>
+                
+                <form class="upload-form">
+                    <label for="excel-file" class="file-upload-label">
+                        <i class='bx bx-cloud-upload'></i>
+                        <span>Klik untuk memilih file...</span>
+                        <small>.xls atau .xlsx</small>
+                    </label>
+                    <input type="file" id="excel-file" name="excel-file" accept=".xls, .xlsx" hidden>
+                    <span id="file-name" class="file-name">Tidak ada file yang dipilih</span>
+                    
+                    <button type="submit" class="btn-submit">
+                        <i class='bx bx-upload'></i> Unggah dan Proses
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+    
+    <script>
+        const fileInput = document.getElementById('excel-file');
+        const fileNameSpan = document.getElementById('file-name');
+        const fileLabelSpan = document.querySelector('.file-upload-label span');
+
+        fileInput.addEventListener('change', () => {
+            if (fileInput.files.length > 0) {
+                fileNameSpan.textContent = `File terpilih: ${fileInput.files[0].name}`;
+                fileLabelSpan.textContent = 'Ganti File...';
+            } else {
+                fileNameSpan.textContent = 'Tidak ada file yang dipilih';
+                fileLabelSpan.textContent = 'Klik untuk memilih file...';
+            }
+        });
+    </script>
+</body>
+</html>

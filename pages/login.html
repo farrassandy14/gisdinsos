@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Dinsos Kota Batu</title>
+    <link rel="stylesheet" href="../assets/css/login_style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <div class="login-header">
+                <img src="../assets/images/Logo Dinas Sosial.png" alt="Logo Dinsos" class="logo">
+                <h2>Admin Panel</h2>
+                <p>Silakan masuk untuk mengelola data.</p>
+            </div>
+            <form class="login-form" action="admin_dashboard.html" method="POST">
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="contoh@email.com">
+                </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required placeholder="Masukkan password">
+                </div>
+                <button type="submit" class="btn-login">Login</button>
+            </form>
+            <div class="back-link">
+                <a href="./dashboard.html">&larr; Kembali ke Peta Utama</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

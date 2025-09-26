@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelola Data - Dinsos Kota Batu</title>
+    <link rel="stylesheet" href="../assets/css/kelola_data_style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <img src="../assets/images/Logo Dinas Sosial.png" alt="Logo Dinsos" class="logo-icon">
+            <h1 class="logo-text">Admin Dinsos</h1>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="admin_dashboard.html"><i class='bx bxs-dashboard'></i> Dasbor</a></li>
+            <li class="active"><a href="kelola_data.html"><i class='bx bxs-data'></i> Kelola Data</a></li>
+            <li><a href="unggah_excel.html"><i class='bx bxs-file-import'></i> Unggah Excel</a></li>
+            <li><a href="manajemen_staf.html"><i class='bx bxs-user-account'></i> Manajemen Staf</a></li>
+            <li><a href="../index.html"><i class='bx bx-log-out'></i> Logout</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <header class="main-header">
+            <h2>Kelola Data Lansia</h2>
+            <div class="user-info">
+                <span>admin@dinsos.batu.go.id</span>
+                <img src="../assets/images/user-avatar.png" alt="Avatar" class="avatar">
+            </div>
+        </header>
+
+        <section class="content">
+            <div class="content-card">
+                <div class="table-controls">
+                    <div class="search-box">
+                        <i class='bx bx-search'></i>
+                        <input type="search" placeholder="Cari berdasarkan NIK atau Nama...">
+                    </div>
+                    <button class="btn-add"><i class='bx bx-plus'></i> Tambah Data Baru</button>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>NIK</th>
+                                <th>Nama Lengkap</th>
+                                <th>Desa/Kelurahan</th>
+                                <th>Kecamatan</th>
+                                <th>Keterangan</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>3579012345678001</td>
+                                <td>Siti Aminah</td>
+                                <td>Temas</td>
+                                <td>Batu</td>
+                                <td>Lansia Potensial</td>
+                                <td class="action-cell">
+                                    <button class="btn-action btn-edit" title="Edit"><i class='bx bxs-edit'></i></button>
+                                    <button class="btn-action btn-delete" title="Hapus"><i class='bx bxs-trash'></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>3579023456789002</td>
+                                <td>Budi Santoso</td>
+                                <td>Tlekung</td>
+                                <td>Junrejo</td>
+                                <td>Lansia Terlantar</td>
+                                <td class="action-cell">
+                                    <button class="btn-action btn-edit" title="Edit"><i class='bx bxs-edit'></i></button>
+                                    <button class="btn-action btn-delete" title="Hapus"><i class='bx bxs-trash'></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>3579034567890003</td>
+                                <td>Sri Rejeki</td>
+                                <td>Tulungrejo</td>
+                                <td>Bumiaji</td>
+                                <td>Lansia Potensial</td>
+                                <td class="action-cell">
+                                    <button class="btn-action btn-edit" title="Edit"><i class='bx bxs-edit'></i></button>
+                                    <button class="btn-action btn-delete" title="Hapus"><i class='bx bxs-trash'></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dasbor Admin - Dinsos Kota Batu</title>
+    <link rel="stylesheet" href="../assets/css/admin_style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <img src="../assets/images/Logo Dinas Sosial.png" alt="Logo Dinsos" class="logo-icon">
+            <h1 class="logo-text">Admin Dinsos</h1>
+        </div>
+        <ul class="sidebar-menu">
+            <li class="active"><a href="admin_dashboard.html"><i class='bx bxs-dashboard'></i> Dasbor</a></li>
+            <li><a href="kelola_data.html"><i class='bx bxs-data'></i> Kelola Data</a></li>
+            <li><a href="unggah_excel.html"><i class='bx bxs-file-import'></i> Unggah Excel</a></li>
+            <li><a href="#"><i class='bx bxs-user-account'></i> Manajemen Staf</a></li>
+            <li><a href="../index.html"><i class='bx bx-log-out'></i> Logout</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <header class="main-header">
+            <h2>Selamat Datang, Admin!</h2>
+            <div class="user-info">
+                <span>admin@dinsos.batu.go.id</span>
+                <img src="../assets/images/user-avatar.png" alt="Avatar" class="avatar">
+            </div>
+        </header>
+
+        <section class="content">
+            <h3 class="content-title">Ringkasan Data</h3>
+            <div class="stat-cards">
+                <div class="card">
+                    <div class="card-icon"><i class='bx bx-user-pin'></i></div>
+                    <div class="card-info">
+                        <h4>1,520</h4>
+                        <p>Total Data Lansia</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class='bx bx-map-pin'></i></div>
+                    <div class="card-info">
+                        <h4>3</h4>
+                        <p>Jumlah Kecamatan</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class='bx bx-buildings'></i></div>
+                    <div class="card-info">
+                        <h4>19</h4>
+                        <p>Jumlah Desa/Kelurahan</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="content-title">Aksi Cepat</h3>
+            <div class="quick-actions">
+                <a href="kelola_data.html" class="action-button">
+                    <i class='bx bx-edit-alt'></i>
+                    <span>Kelola Data Individual</span>
+                </a>
+                <a href="unggah_excel.html" class="action-button">
+                    <i class='bx bx-cloud-upload'></i>
+                    <span>Unggah Data Massal</span>
+                </a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

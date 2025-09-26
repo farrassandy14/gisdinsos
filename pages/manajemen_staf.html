@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    <title>Manajemen Staf - Dinsos Kota Batu</title>
+    <link rel="stylesheet" href="../assets/css/manajemen_staf_style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <img src="../assets/images/Logo Dinas Sosial.png" alt="Logo Dinsos" class="logo-icon">
+            <h1 class="logo-text">Admin Dinsos</h1>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="admin_dashboard.html"><i class='bx bxs-dashboard'></i> Dasbor</a></li>
+            <li><a href="kelola_data.html"><i class='bx bxs-data'></i> Kelola Data</a></li>
+            <li><a href="unggah_excel.html"><i class='bx bxs-file-import'></i> Unggah Excel</a></li>
+            <li class="active"><a href="manajemen_staf.html"><i class='bx bxs-user-account'></i> Manajemen Staf</a></li>
+            <li><a href="../index.html"><i class='bx bx-log-out'></i> Logout</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <header class="main-header">
+            <h2>Manajemen Staf</h2>
+            <div class="user-info">
+                <span>adminutama@dinsos.batu.go.id</span>
+                <img src="../assets/images/user-avatar.png" alt="Avatar" class="avatar">
+            </div>
+        </header>
+
+        <section class="content">
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3 class="card-title">Tambah Staf Baru</h3>
+                    <form class="staff-form">
+                        <div class="input-group">
+                            <label for="nama_lengkap">Nama Lengkap</label>
+                            <input type="text" id="nama_lengkap" required placeholder="Masukkan nama lengkap">
+                        </div>
+                        <div class="input-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="Masukkan email aktif">
+                        </div>
+                        <div class="input-group">
+                            <label for="password">Password Sementara</label>
+                            <input type="password" id="password" required placeholder="Buat password sementara">
+                        </div>
+                        <button type="submit" class="btn-submit"><i class='bx bx-user-plus'></i> Tambah Akun</button>
+                    </form>
+                </div>
+                <div class="content-card">
+                    <h3 class="card-title">Daftar Staf Aktif</h3>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Nama</th>
+                                    <th>Email</th>
+                                    <th>Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Admin Utama</td>
+                                    <td>adminutama@dinsos.batu.go.id</td>
+                                    <td class="action-cell">
+                                        </td>
+                                </tr>
+                                <tr>
+                                    <td>Staf Lapangan 1</td>
+                                    <td>staf1@dinsos.batu.go.id</td>
+                                    <td class="action-cell">
+                                        <button class="btn-action btn-delete" title="Hapus"><i class='bx bxs-trash'></i></button>
+                                    </td>
+                                </tr>
+                                 <tr>
+                                    <td>Staf Input Data</td>
+                                    <td>staf2@dinsos.batu.go.id</td>
+                                    <td class="action-cell">
+                                        <button class="btn-action btn-delete" title="Hapus"><i class='bx bxs-trash'></i></button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

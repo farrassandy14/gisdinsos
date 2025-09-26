@@ -1,0 +1,185 @@
+/* === GENERAL STYLES & RESET === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    height: 100vh;
+    background-color: #f7f9fc;
+    color: #333;
+    overflow: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ================================= 
+   ===         SIDEBAR           ===
+   ================================= */
+
+.sidebar {
+    width: 280px;
+    background-color: #ffffff;
+    padding: 24px;
+    display: flex;
+    flex-direction: column; 
+    border-right: 1px solid #e0e0e0;
+}
+
+/* --- Header & Logo --- */
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.logo-icon {
+    height: 70px; 
+    width: auto;
+    object-fit: contain; 
+    margin-right: 12px;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* --- Search Bar --- */
+.search-bar {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.search-bar .icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 12px 12px 12px 40px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background-color: #f7f9fc;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* --- Navigation & Layers --- */
+.nav-section {
+    margin-bottom: 30px;
+}
+
+.nav-title {
+    font-size: 12px;
+    font-weight: 500;
+    color: #999;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.layer-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.layer-item input[type="checkbox"] {
+    margin-right: 15px;
+    width: 18px;
+    height: 18px;
+}
+
+.layer-item .icon-circle {
+    margin-right: 15px;
+    font-size: 20px;
+    color: #3498db;
+}
+
+/* --- Footer --- */
+.sidebar-footer {
+    margin-top: auto; 
+    text-align: center; 
+    font-size: 12px;
+    color: #aaa;
+}
+
+.sidebar-footer p{
+    margin-bottom: 10px;
+}
+
+.social-icons a {
+    margin: 0 8px 0 0;
+    font-size: 20px;
+    color: #bbb;
+}
+
+/* ================================= 
+   ===       MAIN CONTENT        ===
+   ================================= */
+
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Header --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.menu-toggle i {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.btn-login {
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.btn-login:hover {
+    background-color: #0056b3;
+}
+
+/* --- Map Container --- */
+#map-container {
+    flex-grow: 1;
+    background-color: #e9ecef;
+    border: 2px dashed #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #999;
+    font-size: 1.5rem;
+}
+
+#map-container::before {
+    content: 'Area Peta Akan Ditampilkan di Sini';
+}
